@@ -1,0 +1,28 @@
+{
+  "greetings": [
+    "Halo! Saya EnergyBot. Ada yang bisa saya bantu tentang ilmu energi?",
+    "Hai peneliti muda! Mau tanya apa hari ini tentang perubahan energi?",
+    "Selamat datang! Saya di sini untuk menjawab pertanyaanmu seputar sains energi."
+  ],
+  "keywords": {
+    "energi": "Energi adalah kemampuan untuk melakukan usaha. Energi tidak dapat diciptakan atau dimusnahkan, hanya bisa berubah bentuk (Hukum Kekekalan Energi).",
+    "listrik": "Energi listrik mengalir melalui konduktor. Contoh perubahannya: Listrik -> Cahaya (lampu) atau Listrik -> Panas (setrika).",
+    "panas": "Energi panas atau termal muncul dari getaran atom. Matahari adalah sumber energi panas terbesar kita.",
+    "cahaya": "Energi cahaya merambat dalam gelombang elektromagnetik. Tumbuhan menggunakannya untuk fotosintesis (Cahaya -> Kimia).",
+    "gerak": "Energi gerak atau kinetik dimiliki benda berpindah tempat. Contoh: Angin memutar turbin (Gerak -> Listrik) atau kaki yang mengayuh sepeda (Kimia -> Gerak).",
+    "kimia": "Energi kimia tersimpan dalam bahan seperti baterai, makanan, dan bensin. Tubuhmu mengubah energi kimia makanan jadi tenaga!",
+    "kuis": "Kamu bisa menguji pengetahuanmu di bagian 'Kuis Energi' di bawah ya! Ada banyak tantangan seru menantimu.",
+    "simulasi": "Coba deh simulasi lampu di atas untuk melihat bagaimana saklar mengontrol aliran energi listrik.",
+    "hukum": "Hukum Kekekalan Energi menyatakan bahwa energi tidak dapat diciptakan atau dimusnahkan, hanya dapat diubah dari satu bentuk ke bentuk lainnya.",
+    "listrik ke cahaya": "Elektron yang mengalir melalui filamen atau LED menghasilkan pancaran foton yang kita lihat sebagai cahaya. Contoh: Lampu, Monitor TV, Smartphone.",
+    "kimia ke panas": "Reaksi kimia dalam bahan bakar atau baterai melepaskan energi kinetik molekuler yang meningkatkan suhu. Contoh: Lilin menyala, Api unggun.",
+    "cahaya ke listrik": "Foton cahaya matahari mengeksitasi elektron pada sel surya untuk menciptakan aliran arus listrik melalui Panel Surya.",
+    "gerak ke listrik": "Putaran turbin oleh angin atau air memutar magnet di dalam generator untuk menghasilkan listrik. Contoh: PLTB atau Dinamo Sepeda.",
+    "matahari": "Fakta seru: Matahari mengirimkan lebih banyak energi ke Bumi dalam satu jam daripada yang digunakan seluruh dunia dalam satu tahun!",
+    "petir": "Tahukah kamu? Petir membawa energi listrik yang cukup untuk memanggang 100.000 potong roti tawar!",
+    "tubuh": "Tubuh manusia menghasilkan sekitar 100 watt panas saat beristirahat – cukup untuk menyalakan lampu bohlam standar.",
+    "fakta": "Ingin fakta seru? Coba tanya tentang: matahari, petir, atau tubuh manusia.",
+    "baterai": "Baterai pertama ditemukan oleh Alessandro Volta pada tahun 1800 menggunakan tumpukan logam dan air garam."
+  },
+  "fallback": "Wah, pertanyaan menarik! Coba gunakan kata kunci seperti: energi, listrik, panas, cahaya, gerak, atau kimia."
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "Perubahan energi apa yang terjadi pada lampu pijar saat dinyalakan?",
+    "options": [
+      "Energi Listrik menjadi Energi Gerak",
+      "Energi Listrik menjadi Energi Cahaya dan Panas",
+      "Energi Kimia menjadi Energi Listrik",
+      "Energi Panas menjadi Energi Gerak"
+    ],
+    "answer": 1,
+    "explanation": "Lampu pijar mengubah energi listrik menjadi energi cahaya untuk menerangi ruangan, namun juga menghasilkan energi panas sebagai efek samping."
+  },
+  {
+    "id": 2,
+    "question": "Manusia mendapatkan energi untuk beraktivitas dari makanan. Perubahan energi yang terjadi adalah...",
+    "options": [
+      "Energi Kimia menjadi Energi Gerak",
+      "Energi Listrik menjadi Energi Panas",
+      "Energi Gerak menjadi Energi Kimia",
+      "Energi Cahaya menjadi Energi Kimia"
+    ],
+    "answer": 0,
+    "explanation": "Makanan mengandung energi kimia yang diolah tubuh menjadi energi gerak (kinetik) untuk beraktivitas."
+  },
+  {
+    "id": 3,
+    "question": "Panel surya adalah alat yang digunakan untuk mengubah...",
+    "options": [
+      "Energi Gerak menjadi Energi Listrik",
+      "Energi Cahaya Matahari menjadi Energi Listrik",
+      "Energi Panas menjadi Energi Kimia",
+      "Energi Listrik menjadi Energi Cahaya"
+    ],
+    "answer": 1,
+    "explanation": "Panel surya menyerap cahaya matahari and mengubahnya secara langsung menjadi energi listrik melalui sel fotovoltaik."
+  },
+  {
+    "id": 4,
+    "question": "Pada setrika listrik, terjadi perubahan energi...",
+    "options": [
+      "Listrik menjadi Gerak",
+      "Kimia menjadi Panas",
+      "Listrik menjadi Panas",
+      "Panas menjadi Cahaya"
+    ],
+    "answer": 2,
+    "explanation": "Setrika menggunakan elemen pemanas untuk mengubah energi listrik menjadi energi panas yang digunakan untuk merapikan pakaian."
+  },
+  {
+    "id": 5,
+    "question": "Kipas angin mengubah energi listrik menjadi energi...",
+    "options": [
+      "Bunyi",
+      "Gerak",
+      "Panas",
+      "Kimia"
+    ],
+    "answer": 1,
+    "explanation": "Motor listrik pada kipas angin mengubah energi listrik menjadi energi gerak yang memutar baling-baling."
+  },
+  {
+    "id": 6,
+    "question": "Baterai atau aki yang sedang digunakan pada kendaraan mengubah...",
+    "options": [
+      "Energi Kimia menjadi Energi Listrik",
+      "Energi Listrik menjadi Energi Gerak",
+      "Energi Panas menjadi Energi Kimia",
+      "Energi Cahaya menjadi Energi Listrik"
+    ],
+    "answer": 0,
+    "explanation": "Baterai menyimpan energi dalam bentuk kimia dan melepaskannya sebagai energi listrik saat dihubungkan ke rangkaian."
+  },
+  {
+    "id": 7,
+    "question": "Saat memasak menggunakan kompor gas, terjadi perubahan energi...",
+    "options": [
+      "Energi Panas menjadi Energi Kimia",
+      "Energi Kimia menjadi Energi Panas",
+      "Energi Listrik menjadi Energi Panas",
+      "Energi Gerak menjadi Energi Kimia"
+    ],
+    "answer": 1,
+    "explanation": "Bahan bakar gas memiliki energi kimia yang dilepaskan melalui pembakaran menjadi energi panas."
+  },
+  {
+    "id": 8,
+    "question": "Alat musik piano elektronik atau speaker mengubah...",
+    "options": [
+      "Energi Bunyi menjadi Energi Listrik",
+      "Energi Listrik menjadi Energi Bunyi",
+      "Energi Gerak menjadi Energi Panas",
+      "Energi Kimia menjadi Energi Bunyi"
+    ],
+    "answer": 1,
+    "explanation": "Speaker menerima sinyal listrik dan menggetarkan membran untuk menghasilkan gelombang bunyi."
+  },
+  {
+    "id": 9,
+    "question": "Kincir angin raksasa (PLTB) digunakan untuk mengubah...",
+    "options": [
+      "Energi Listrik menjadi Energi Gerak",
+      "Energi Gerak menjadi Energi Listrik",
+      "Energi Panas menjadi Energi Listrik",
+      "Energi Cahaya menjadi Energi Gerak"
+    ],
+    "answer": 1,
+    "explanation": "Angin menggerakkan kincir (energi gerak), yang kemudian memutar generator untuk menghasilkan energi listrik."
+  },
+  {
+    "id": 10,
+    "question": "Benda yang jatuh dari ketinggian memiliki energi potensial yang berubah menjadi...",
+    "options": [
+      "Energi Kimia",
+      "Energi Gerak (Kinetik)",
+      "Energi Cahaya",
+      "Energi Listrik"
+    ],
+    "answer": 1,
+    "explanation": "Semakin benda jatuh ke bawah, energi potensial gravitasinya berkurang dan berubah menjadi energi gerak yang semakin cepat."
+  }
+]

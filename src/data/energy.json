@@ -1,0 +1,44 @@
+[
+  {
+    "id": "panas",
+    "title": "Energi Panas (Termal)",
+    "description": "Energi yang berpindah karena perbedaan suhu. Digunakan untuk memasak, menghangatkan ruangan, dan pembangkit listrik.",
+    "icon": "Flame",
+    "color": "text-orange-500"
+  },
+  {
+    "id": "listrik",
+    "title": "Energi Listrik",
+    "description": "Energi yang dihasilkan oleh muatan listrik yang bergerak. Paling banyak digunakan dalam perangkat elektronik.",
+    "icon": "Zap",
+    "color": "text-yellow-500"
+  },
+  {
+    "id": "kimia",
+    "title": "Energi Kimia",
+    "description": "Energi yang tersimpan dalam ikatan kimia atom. Contohnya ada pada makanan, baterai, dan bahan bakar.",
+    "icon": "Beaker",
+    "color": "text-green-500"
+  },
+  {
+    "id": "gerak",
+    "title": "Energi Gerak (Kinetik)",
+    "description": "Energi yang dimiliki oleh benda yang bergerak. Semakin cepat benda bergerak, semakin besar energi geraknya.",
+    "icon": "Wind",
+    "color": "text-blue-500"
+  },
+  {
+    "id": "cahaya",
+    "title": "Energi Cahaya",
+    "description": "Energi yang dipancarkan oleh sumber cahaya seperti matahari atau lampu, memungkinkan kita untuk melihat.",
+    "icon": "Sun",
+    "color": "text-yellow-400"
+  },
+  {
+    "id": "potensial",
+    "title": "Energi Potensial",
+    "description": "Energi yang tersimpan pada benda karena posisi atau ketinggiannya. Contohnya air terjun atau buah di atas pohon.",
+    "icon": "ArrowDown",
+    "color": "text-purple-500"
+  }
+]
